@@ -1,7 +1,7 @@
 {
  "_comment": "Congress.gov policy area (topic) for each bill voted on in this Congress, keyed by the Clerk's bill number as in all_votes.csv. Special rules (resolutions 'providing for consideration of' other bills) are all filed under 'Congress'; 'ruleFor' lists the bills they set up, so the page shows those bills' topics instead. Written by fetch_legislation.py.",
  "congress": 119,
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "bills": {
   "H CON RES 108": {
    "policyArea": "International Affairs",
@@ -732,6 +732,11 @@
    "policyArea": "Government Operations and Politics",
    "title": "To direct the United States Postal Service to designate single, unique ZIP Codes for certain communities, and for other purposes.",
    "checked": "2026-11-11"
+  },
+  "H R 3100": {
+   "policyArea": "Crime and Law Enforcement",
+   "title": "CHILD Act of 2026",
+   "checked": "2026-12-01"
   },
   "H R 3106": {
    "policyArea": "Emergency Management",
@@ -2502,6 +2507,11 @@
    "policyArea": "Commerce",
    "title": "Small Business Innovation and Economic Security Act",
    "checked": "2026-11-11"
+  },
+  "S 4394": {
+   "policyArea": "Crime and Law Enforcement",
+   "title": "Promoting Police Leadership Act",
+   "checked": "2026-12-01"
   },
   "S 4465": {
    "policyArea": "Armed Forces and National Security",
