@@ -1,7 +1,7 @@
 {
  "_comment": "Cache for fetch_legislation.py, keyed by the Clerk's bill number. 'originals': Bioguide IDs of each bill's original cosponsors. 'stages': first date of each key action (reported by committee, passed House, passed Senate, presented to the President, vetoed, became law). 'sponsors': sponsor of each co-led bill.",
  "congress": 119,
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "originals": {
   "H CON RES 114": {
    "originals": [
@@ -2565,7 +2565,7 @@
   "H R 10307": {
    "originals": [],
    "total": 1,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "H R 1031": {
    "originals": [
@@ -3954,7 +3954,7 @@
     "P000620"
    ],
    "total": 1,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "H R 1123": {
    "originals": [
@@ -11452,6 +11452,18 @@
    "total": 23,
    "checked": "2026-11-11"
   },
+  "H R 2352": {
+   "originals": [
+    "K000389",
+    "M000312",
+    "J000298",
+    "T000481",
+    "D000530",
+    "R000617"
+   ],
+   "total": 34,
+   "checked": "2026-12-03"
+  },
   "H R 2353": {
    "originals": [
     "V000131",
@@ -14864,7 +14876,7 @@
     "T000486"
    ],
    "total": 119,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "H R 3078": {
    "originals": [
@@ -15311,8 +15323,8 @@
     "I000058",
     "T000467"
    ],
-   "total": 151,
-   "checked": "2026-11-11"
+   "total": 154,
+   "checked": "2026-12-03"
   },
   "H R 3194": {
    "originals": [
@@ -28810,7 +28822,7 @@
     "C001112"
    ],
    "total": 34,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "H R 7391": {
    "originals": [
@@ -36661,7 +36673,7 @@
     "G000587"
    ],
    "total": 43,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "H RES 1405": {
    "originals": [
@@ -38415,7 +38427,7 @@
     "S000344"
    ],
    "total": 85,
-   "checked": "2026-12-02"
+   "checked": "2026-12-03"
   },
   "H RES 189": {
    "originals": [

@@ -1,7 +1,7 @@
 {
  "_comment": "Congress.gov policy area (topic) for each bill voted on in this Congress, keyed by the Clerk's bill number as in all_votes.csv. Special rules (resolutions 'providing for consideration of' other bills) are all filed under 'Congress'; 'ruleFor' lists the bills they set up, so the page shows those bills' topics instead. Written by fetch_legislation.py.",
  "congress": 119,
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "bills": {
   "H CON RES 108": {
    "policyArea": "International Affairs",
@@ -262,6 +262,11 @@
    "policyArea": "Education",
    "title": "PROTECT Our Kids Act",
    "checked": "2026-11-11"
+  },
+  "H R 11142": {
+   "policyArea": "Congress",
+   "title": "Stop Insider Trading Act",
+   "checked": "2026-12-03"
   },
   "H R 1118": {
    "policyArea": "Government Operations and Politics",
@@ -833,6 +838,11 @@
    "title": "Protect Children’s Innocence Act",
    "checked": "2026-11-11"
   },
+  "H R 3495": {
+   "policyArea": "Labor and Employment",
+   "title": "Direct Seller and Real Estate Agent Harmonization Act",
+   "checked": "2026-12-03"
+  },
   "H R 35": {
    "policyArea": "Crime and Law Enforcement",
    "title": "Agent Raul Gonzalez Officer Safety Act",
@@ -978,6 +988,11 @@
    "title": "Kayla Hamilton Act",
    "checked": "2026-11-11"
   },
+  "H R 4382": {
+   "policyArea": "Finance and Financial Sector",
+   "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
+   "checked": "2026-12-03"
+  },
   "H R 4405": {
    "policyArea": "Crime and Law Enforcement",
    "title": "Epstein Files Transparency Act",
@@ -1122,6 +1137,11 @@
    "policyArea": "Crime and Law Enforcement",
    "title": "District of Columbia Cash Bail Reform Act of 2025",
    "checked": "2026-11-11"
+  },
+  "H R 5267": {
+   "policyArea": "Labor and Employment",
+   "title": "American Franchise Act",
+   "checked": "2026-12-03"
   },
   "H R 530": {
    "policyArea": "Armed Forces and National Security",
@@ -1988,6 +2008,16 @@
     "H R 2347"
    ]
   },
+  "H RES 1679": {
+   "policyArea": "Congress",
+   "title": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
+   "checked": "2026-12-03",
+   "ruleFor": [
+    "H R 11142",
+    "H R 3495",
+    "H R 5267"
+   ]
+  },
   "H RES 177": {
    "policyArea": "Congress",
    "title": "Providing for consideration of the joint resolution (H.J. Res. 42) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program for Appliance Standards: Certification Requirements, Labeling Requirements, and Enforcement Provisions for Certain Consumer Products and Commercial Equipment\"; providing for consideration of the joint resolution (H.J. Res. 61) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"National Emission Standards for Hazardous Air Pollutants: Rubber Tire Manufacturing\"; and providing for consideration of the joint resolution (S.J. Res. 11) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Ocean Energy Management relating to \"Protection of Marine Archaeological Resources\".",
@@ -2470,6 +2500,11 @@
    "policyArea": "Public Lands and Natural Resources",
    "title": "Jocelyn Nungaray National Wildlife Refuge Act",
    "checked": "2026-11-11"
+  },
+  "S 162": {
+   "policyArea": "Families",
+   "title": "Recruiting Families Using Data Act of 2025",
+   "checked": "2026-12-03"
   },
   "S 2": {
    "policyArea": "Immigration",
