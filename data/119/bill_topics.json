@@ -1,7 +1,7 @@
 {
  "_comment": "Congress.gov policy area (topic) for each bill voted on in this Congress, keyed by the Clerk's bill number as in all_votes.csv. Special rules (resolutions 'providing for consideration of' other bills) are all filed under 'Congress'; 'ruleFor' lists the bills they set up, so the page shows those bills' topics instead. Written by fetch_legislation.py.",
  "congress": 119,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "bills": {
   "H CON RES 108": {
    "policyArea": "International Affairs",
@@ -1998,7 +1998,7 @@
   "H RES 1655": {
    "policyArea": "",
    "title": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors.",
-   "checked": "2026-12-02"
+   "checked": "2026-12-09"
   },
   "H RES 1678": {
    "policyArea": "Congress",
@@ -2556,6 +2556,11 @@
    "title": "Secure Rural Schools Reauthorization Act of 2025",
    "checked": "2026-11-11"
   },
+  "S 3897": {
+   "policyArea": "Crime and Law Enforcement",
+   "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
+   "checked": "2026-12-09"
+  },
   "S 3971": {
    "policyArea": "Commerce",
    "title": "Small Business Innovation and Economic Security Act",
@@ -2565,6 +2570,11 @@
    "policyArea": "Crime and Law Enforcement",
    "title": "Promoting Police Leadership Act",
    "checked": "2026-12-01"
+  },
+  "S 4395": {
+   "policyArea": "Finance and Financial Sector",
+   "title": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
+   "checked": "2026-12-09"
   },
   "S 4465": {
    "policyArea": "Armed Forces and National Security",
