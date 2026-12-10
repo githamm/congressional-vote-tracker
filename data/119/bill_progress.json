@@ -1,7 +1,7 @@
 {
  "_comment": "Cache for fetch_legislation.py, keyed by the Clerk's bill number. 'originals': Bioguide IDs of each bill's original cosponsors. 'stages': first date of each key action (reported by committee, passed House, passed Senate, presented to the President, vetoed, became law). 'sponsors': sponsor of each co-led bill.",
  "congress": 119,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "originals": {
   "H CON RES 114": {
    "originals": [
@@ -2565,7 +2565,7 @@
   "H R 10307": {
    "originals": [],
    "total": 1,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "H R 1031": {
    "originals": [
@@ -3913,8 +3913,8 @@
     "W000822",
     "W000788"
    ],
-   "total": 140,
-   "checked": "2026-11-11"
+   "total": 141,
+   "checked": "2026-12-10"
   },
   "H R 1107": {
    "originals": [
@@ -3954,7 +3954,7 @@
     "P000620"
    ],
    "total": 1,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "H R 11203": {
    "originals": [
@@ -3968,8 +3968,8 @@
     "W000187",
     "N000147"
    ],
-   "total": 12,
-   "checked": "2026-12-09"
+   "total": 16,
+   "checked": "2026-12-10"
   },
   "H R 11209": {
    "originals": [
@@ -3986,7 +3986,7 @@
     "B001295"
    ],
    "total": 11,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "H R 11213": {
    "originals": [
@@ -3999,14 +3999,14 @@
     "E000071"
    ],
    "total": 11,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "H R 11225": {
    "originals": [
     "B000825"
    ],
    "total": 1,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "H R 1123": {
    "originals": [
@@ -4033,8 +4033,8 @@
     "C001039",
     "B000825"
    ],
-   "total": 4,
-   "checked": "2026-12-09"
+   "total": 7,
+   "checked": "2026-12-10"
   },
   "H R 1125": {
    "originals": [
@@ -4056,6 +4056,13 @@
    ],
    "total": 17,
    "checked": "2026-11-11"
+  },
+  "H R 11260": {
+   "originals": [
+    "N000191"
+   ],
+   "total": 1,
+   "checked": "2026-12-10"
   },
   "H R 1131": {
    "originals": [
@@ -11524,7 +11531,7 @@
     "R000617"
    ],
    "total": 34,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "H R 2353": {
    "originals": [
@@ -14937,8 +14944,8 @@
     "I000058",
     "T000486"
    ],
-   "total": 119,
-   "checked": "2026-12-09"
+   "total": 120,
+   "checked": "2026-12-10"
   },
   "H R 3078": {
    "originals": [
@@ -15385,8 +15392,8 @@
     "I000058",
     "T000467"
    ],
-   "total": 157,
-   "checked": "2026-12-09"
+   "total": 158,
+   "checked": "2026-12-10"
   },
   "H R 3194": {
    "originals": [
@@ -17530,6 +17537,11 @@
    ],
    "total": 13,
    "checked": "2026-11-11"
+  },
+  "H R 3871": {
+   "originals": [],
+   "total": 3,
+   "checked": "2026-12-10"
   },
   "H R 3876": {
    "originals": [
@@ -21359,8 +21371,8 @@
   },
   "H R 4863": {
    "originals": [],
-   "total": 46,
-   "checked": "2026-11-11"
+   "total": 50,
+   "checked": "2026-12-10"
   },
   "H R 4872": {
    "originals": [],
@@ -22063,6 +22075,13 @@
    ],
    "total": 43,
    "checked": "2026-11-11"
+  },
+  "H R 4996": {
+   "originals": [
+    "B001324"
+   ],
+   "total": 13,
+   "checked": "2026-12-10"
   },
   "H R 4998": {
    "originals": [
@@ -28884,7 +28903,7 @@
     "C001112"
    ],
    "total": 34,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "H R 7391": {
    "originals": [
@@ -33727,7 +33746,7 @@
     "F000466"
    ],
    "total": 4,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "H R 943": {
    "originals": [
@@ -34616,7 +34635,7 @@
     "H001094"
    ],
    "total": 84,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "H R 989": {
    "originals": [
@@ -36742,7 +36761,7 @@
     "G000587"
    ],
    "total": 43,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "H RES 1405": {
    "originals": [
@@ -42567,10 +42586,16 @@
    "latestActionDate": "2026-12-03"
   },
   "H R 11236": {
-   "latestActionDate": "2026-12-04"
+   "latestActionDate": "2026-12-09"
   },
   "H R 1125": {
    "latestActionDate": "2025-02-07"
+  },
+  "H R 11260": {
+   "latestActionDate": "2026-12-08"
+  },
+  "H R 11275": {
+   "latestActionDate": "2026-12-09"
   },
   "H R 1162": {
    "latestActionDate": "2025-02-10"
@@ -42904,7 +42929,7 @@
    "senate": "2026-12-03",
    "house": "2026-07-20",
    "reported": "2026-07-02",
-   "latestActionDate": "2026-12-03"
+   "latestActionDate": "2026-12-08"
   },
   "H R 3554": {
    "latestActionDate": "2025-05-21"
@@ -44118,6 +44143,12 @@
    "name": "Anna Paulina Luna",
    "party": "R",
    "state": "FL"
+  },
+  "H R 11260": {
+   "id": "S001226",
+   "name": "Andrea Salinas",
+   "party": "D",
+   "state": "OR"
   },
   "H R 1162": {
    "id": "C001120",

@@ -1,7 +1,7 @@
 {
  "_comment": "Congress.gov policy area (topic) for each bill voted on in this Congress, keyed by the Clerk's bill number as in all_votes.csv. Special rules (resolutions 'providing for consideration of' other bills) are all filed under 'Congress'; 'ruleFor' lists the bills they set up, so the page shows those bills' topics instead. Written by fetch_legislation.py.",
  "congress": 119,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "bills": {
   "H CON RES 108": {
    "policyArea": "International Affairs",
@@ -272,6 +272,16 @@
    "policyArea": "Government Operations and Politics",
    "title": "Value Over Cost Act of 2026",
    "checked": "2026-11-11"
+  },
+  "H R 11235": {
+   "policyArea": "Congress",
+   "title": "Stop Insider Trading Act",
+   "checked": "2026-12-10"
+  },
+  "H R 11236": {
+   "policyArea": "Government Operations and Politics",
+   "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+   "checked": "2026-12-10"
   },
   "H R 1156": {
    "policyArea": "Labor and Employment",
@@ -2018,6 +2028,16 @@
     "H R 5267"
    ]
   },
+  "H RES 1689": {
+   "policyArea": "",
+   "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+   "checked": "2026-12-10"
+  },
+  "H RES 1690": {
+   "policyArea": "",
+   "title": "Impeaching Donald John Trump for high crimes and misdemeanors in the House of Representatives.",
+   "checked": "2026-12-10"
+  },
   "H RES 177": {
    "policyArea": "Congress",
    "title": "Providing for consideration of the joint resolution (H.J. Res. 42) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program for Appliance Standards: Certification Requirements, Labeling Requirements, and Enforcement Provisions for Certain Consumer Products and Commercial Equipment\"; providing for consideration of the joint resolution (H.J. Res. 61) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"National Emission Standards for Hazardous Air Pollutants: Rubber Tire Manufacturing\"; and providing for consideration of the joint resolution (S.J. Res. 11) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Ocean Energy Management relating to \"Protection of Marine Archaeological Resources\".",
@@ -2590,6 +2610,11 @@
    "policyArea": "Agriculture and Food",
    "title": "Emergency Conservation Program Improvement Act of 2025",
    "checked": "2026-11-11"
+  },
+  "S 675": {
+   "policyArea": "Arts, Culture, Religion",
+   "title": "Theodore Roosevelt Presidential Library Act",
+   "checked": "2026-12-10"
   },
   "S 723": {
    "policyArea": "Native Americans",
