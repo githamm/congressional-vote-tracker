@@ -1,7 +1,7 @@
 {
  "_comment": "Congress.gov policy area (topic) for each bill voted on in this Congress, keyed by the Clerk's bill number as in all_votes.csv. Special rules (resolutions 'providing for consideration of' other bills) are all filed under 'Congress'; 'ruleFor' lists the bills they set up, so the page shows those bills' topics instead. Written by fetch_legislation.py.",
  "congress": 119,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "bills": {
   "H CON RES 108": {
    "policyArea": "International Affairs",
@@ -12,6 +12,11 @@
    "policyArea": "Economics and Public Finance",
    "title": "Establishing the congressional budget for the United States Government for fiscal year 2027 and setting forth the appropriate budgetary levels for fiscal years 2028 through 2036.",
    "checked": "2026-11-11"
+  },
+  "H CON RES 126": {
+   "policyArea": "International Affairs",
+   "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+   "checked": "2026-12-11"
   },
   "H CON RES 14": {
    "policyArea": "Economics and Public Finance",
@@ -282,6 +287,21 @@
    "policyArea": "Government Operations and Politics",
    "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
    "checked": "2026-12-10"
+  },
+  "H R 11244": {
+   "policyArea": "Armed Forces and National Security",
+   "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+   "checked": "2026-12-11"
+  },
+  "H R 11245": {
+   "policyArea": "Armed Forces and National Security",
+   "title": "Foreign Intelligence Accountability Act",
+   "checked": "2026-12-11"
+  },
+  "H R 11270": {
+   "policyArea": "Agriculture and Food",
+   "title": "Farm, Food, and National Security Act of 2026",
+   "checked": "2026-12-11"
   },
   "H R 1156": {
    "policyArea": "Labor and Employment",
@@ -2038,6 +2058,31 @@
    "title": "Impeaching Donald John Trump for high crimes and misdemeanors in the House of Representatives.",
    "checked": "2026-12-10"
   },
+  "H RES 1691": {
+   "policyArea": "Congress",
+   "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+   "checked": "2026-12-11",
+   "ruleFor": [
+    "H R 11244",
+    "H R 11245"
+   ]
+  },
+  "H RES 1692": {
+   "policyArea": "Congress",
+   "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+   "checked": "2026-12-11",
+   "ruleFor": [
+    "S 4668"
+   ]
+  },
+  "H RES 1693": {
+   "policyArea": "Congress",
+   "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+   "checked": "2026-12-11",
+   "ruleFor": [
+    "H R 11270"
+   ]
+  },
   "H RES 177": {
    "policyArea": "Congress",
    "title": "Providing for consideration of the joint resolution (H.J. Res. 42) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program for Appliance Standards: Certification Requirements, Labeling Requirements, and Enforcement Provisions for Certain Consumer Products and Commercial Equipment\"; providing for consideration of the joint resolution (H.J. Res. 61) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"National Emission Standards for Hazardous Air Pollutants: Rubber Tire Manufacturing\"; and providing for consideration of the joint resolution (S.J. Res. 11) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Ocean Energy Management relating to \"Protection of Marine Archaeological Resources\".",
@@ -2600,6 +2645,11 @@
    "policyArea": "Armed Forces and National Security",
    "title": "A bill to amend the FISA Amendments Act of 2008 to extend the authorities of title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes.",
    "checked": "2026-11-11"
+  },
+  "S 4668": {
+   "policyArea": "Sports and Recreation",
+   "title": "Protect College Sports Act of 2026",
+   "checked": "2026-12-11"
   },
   "S 5": {
    "policyArea": "Immigration",
