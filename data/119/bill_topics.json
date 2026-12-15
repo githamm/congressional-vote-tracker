@@ -1,7 +1,7 @@
 {
  "_comment": "Congress.gov policy area (topic) for each bill voted on in this Congress, keyed by the Clerk's bill number as in all_votes.csv. Special rules (resolutions 'providing for consideration of' other bills) are all filed under 'Congress'; 'ruleFor' lists the bills they set up, so the page shows those bills' topics instead. Written by fetch_legislation.py.",
  "congress": 119,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "bills": {
   "H CON RES 108": {
    "policyArea": "International Affairs",
@@ -302,6 +302,11 @@
    "policyArea": "Agriculture and Food",
    "title": "Farm, Food, and National Security Act of 2026",
    "checked": "2026-12-11"
+  },
+  "H R 11373": {
+   "policyArea": "Taxation",
+   "title": "SECURE 2.0 Technical Corrections Act of 2026",
+   "checked": "2026-12-15"
   },
   "H R 1156": {
    "policyArea": "Labor and Employment",
@@ -2082,6 +2087,11 @@
    "ruleFor": [
     "H R 11270"
    ]
+  },
+  "H RES 1697": {
+   "policyArea": "",
+   "title": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments.",
+   "checked": "2026-12-15"
   },
   "H RES 177": {
    "policyArea": "Congress",
