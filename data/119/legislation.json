@@ -1,7 +1,7 @@
 {
  "_comment": "Bills and resolutions each Colorado House member sponsored or co-led in this Congress, from the Congress.gov API (fetch_legislation.py). Amendments are not included. 'Co-led' means the member was one of 5 or fewer original cosponsors. 'stages' gives the first date of each key action (reported by committee, passed House, passed Senate, presented to the President, vetoed, became law); 'law' is the public law number. Bills whose text was folded into a different law are not counted as becoming law. 'cosponsored' counts every bill the member cosponsored, co-led or not.",
  "congress": 119,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "members": {
   "C001121": {
    "sponsored": {
@@ -45,7 +45,7 @@
      {
       "type": "HR",
       "number": "11334",
-      "title": "To improve mechanisms for reporting on and addressing incidents of civilian harm in connection with United States military operations, and for other purposes.",
+      "title": "Department of Defense Civilian Protection Enhancement Act",
       "introduced": "2026-12-10",
       "policyArea": "",
       "latestAction": "Referred to the House Committee on Armed Services.",
@@ -1617,7 +1617,7 @@
      {
       "type": "HR",
       "number": "11358",
-      "title": "To establish the Dearfield National Historic Site.",
+      "title": "Dearfield National Historic Site Act",
       "introduced": "2026-12-10",
       "policyArea": "",
       "latestAction": "Referred to the House Committee on Natural Resources.",
@@ -2803,7 +2803,7 @@
     ]
    },
    "coled": {
-    "count": 55,
+    "count": 54,
     "becameLaw": 1,
     "bills": [
      {
@@ -3598,25 +3598,6 @@
       "originalCosponsors": 3
      },
      {
-      "type": "HRES",
-      "number": "359",
-      "title": "Supporting the mission and goals of National Fentanyl Awareness Day in 2025, including increasing individual and public awareness of the impact of fake or counterfeit fentanyl pills on families and young people.",
-      "introduced": "2025-04-29",
-      "policyArea": "Health",
-      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "latestActionDate": "2025-04-29",
-      "law": null,
-      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/359",
-      "stages": {},
-      "sponsor": {
-       "id": "P000620",
-       "name": "Brittany Pettersen",
-       "party": "D",
-       "state": "CO"
-      },
-      "originalCosponsors": 5
-     },
-     {
       "type": "HR",
       "number": "2937",
       "title": "PROTECT 911 Act",
@@ -3880,7 +3861,7 @@
      },
      {
       "name": "Health",
-      "count": 76
+      "count": 74
      },
      {
       "name": "Crime and Law Enforcement",
@@ -3899,7 +3880,7 @@
   },
   "P000620": {
    "sponsored": {
-    "count": 51,
+    "count": 52,
     "becameLaw": 0,
     "topics": [
      {
@@ -3924,6 +3905,18 @@
      }
     ],
     "bills": [
+     {
+      "type": "HR",
+      "number": "11460",
+      "title": "CONNECT Act of 2026",
+      "introduced": "2026-12-15",
+      "policyArea": "",
+      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+      "latestActionDate": "2026-12-15",
+      "law": null,
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11460",
+      "stages": {}
+     },
      {
       "type": "HR",
       "number": "11275",
@@ -5939,7 +5932,7 @@
      {
       "type": "HR",
       "number": "11318",
-      "title": "To prohibit Members of Congress and Members-elect from receiving advance payments on copyright royalties unless such payments are donated to charity, and for other purposes.",
+      "title": "Money Out of Politics and Book Advance Accountability Act of 2026",
       "introduced": "2026-12-10",
       "policyArea": "",
       "latestAction": "Referred to the Committee on House Administration, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
@@ -7703,7 +7696,7 @@
       "title": "Expediting Federal Broadband Deployment Reviews Act",
       "introduced": "2025-02-27",
       "policyArea": "Science, Technology, Communications",
-      "latestAction": "Passed Senate without amendment by Unanimous Consent.",
+      "latestAction": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6505)",
       "latestActionDate": "2026-12-14",
       "law": null,
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/1681",
