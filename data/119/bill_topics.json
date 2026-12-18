@@ -1,7 +1,7 @@
 {
  "_comment": "Congress.gov policy area (topic) for each bill voted on in this Congress, keyed by the Clerk's bill number as in all_votes.csv. Special rules (resolutions 'providing for consideration of' other bills) are all filed under 'Congress'; 'ruleFor' lists the bills they set up, so the page shows those bills' topics instead. Written by fetch_legislation.py.",
  "congress": 119,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "bills": {
   "H CON RES 108": {
    "policyArea": "International Affairs",
@@ -138,6 +138,11 @@
    "title": "Disapproving the action of the District of Columbia Council in approving the D.C. Income and Franchise Tax Conformity and Revision Temporary Amendment Act of 2025.",
    "checked": "2026-11-11"
   },
+  "H J RES 152": {
+   "policyArea": "Government Operations and Politics",
+   "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
+   "checked": "2026-12-18"
+  },
   "H J RES 20": {
    "policyArea": "Energy",
    "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program: Energy Conservation Standards for Consumer Gas-fired Instantaneous Water Heaters\".",
@@ -268,10 +273,20 @@
    "title": "PROTECT Our Kids Act",
    "checked": "2026-11-11"
   },
+  "H R 11115": {
+   "policyArea": "Energy",
+   "title": "Fuel Freedom Act of 2026",
+   "checked": "2026-12-18"
+  },
   "H R 11142": {
    "policyArea": "Congress",
    "title": "Stop Insider Trading Act",
    "checked": "2026-12-03"
+  },
+  "H R 11158": {
+   "policyArea": "Immigration",
+   "title": "Unaccompanied Children Protection and Accountability Act",
+   "checked": "2026-12-18"
   },
   "H R 1118": {
    "policyArea": "Government Operations and Politics",
@@ -303,10 +318,25 @@
    "title": "Farm, Food, and National Security Act of 2026",
    "checked": "2026-12-11"
   },
+  "H R 11346": {
+   "policyArea": "",
+   "title": "To amend the definition of youth offender in the District of Columbia, and for other purposes.",
+   "checked": "2026-12-18"
+  },
   "H R 11373": {
    "policyArea": "Taxation",
    "title": "SECURE 2.0 Technical Corrections Act of 2026",
    "checked": "2026-12-15"
+  },
+  "H R 11424": {
+   "policyArea": "Water Resources Development",
+   "title": "Sam Graves Water Resources Development Act of 2026",
+   "checked": "2026-12-18"
+  },
+  "H R 1144": {
+   "policyArea": "Crime and Law Enforcement",
+   "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025",
+   "checked": "2026-12-18"
   },
   "H R 1156": {
    "policyArea": "Labor and Employment",
@@ -1113,6 +1143,11 @@
    "title": "D. C. Criminal Reforms to Immediately Make Everyone Safe Act of 2025",
    "checked": "2026-11-11"
   },
+  "H R 4931": {
+   "policyArea": "Public Lands and Natural Resources",
+   "title": "National Park System Long-Term Lease Investment Act",
+   "checked": "2026-12-18"
+  },
   "H R 495": {
    "policyArea": "Immigration",
    "title": "Subterranean Border Defense Act",
@@ -1373,6 +1408,11 @@
    "title": "Consolidated Appropriations Act, 2026",
    "checked": "2026-11-11"
   },
+  "H R 7273": {
+   "policyArea": "Science, Technology, Communications",
+   "title": "NASA Reauthorization Act of 2026",
+   "checked": "2026-12-18"
+  },
   "H R 736": {
    "policyArea": "Finance and Financial Sector",
    "title": "Protect Small Businesses from Excessive Paperwork Act of 2025",
@@ -1542,6 +1582,11 @@
    "policyArea": "Economics and Public Finance",
    "title": "Agriculture, Rural Development, Food and Drug Administration, and Related Agency Appropriations Act, 2027",
    "checked": "2026-11-11"
+  },
+  "H R 8730": {
+   "policyArea": "Foreign Trade and International Finance",
+   "title": "Connected Vehicle Security Act of 2026",
+   "checked": "2026-12-18"
   },
   "H R 875": {
    "policyArea": "Immigration",
@@ -2120,6 +2165,11 @@
     "H R 2306"
    ]
   },
+  "H RES 1704": {
+   "policyArea": "",
+   "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments.",
+   "checked": "2026-12-18"
+  },
   "H RES 177": {
    "policyArea": "Congress",
    "title": "Providing for consideration of the joint resolution (H.J. Res. 42) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Energy relating to \"Energy Conservation Program for Appliance Standards: Certification Requirements, Labeling Requirements, and Enforcement Provisions for Certain Consumer Products and Commercial Equipment\"; providing for consideration of the joint resolution (H.J. Res. 61) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"National Emission Standards for Hazardous Air Pollutants: Rubber Tire Manufacturing\"; and providing for consideration of the joint resolution (S.J. Res. 11) providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Ocean Energy Management relating to \"Protection of Marine Archaeological Resources\".",
@@ -2583,6 +2633,11 @@
    "title": "Fallen Servicemembers Religious Heritage Restoration Act",
    "checked": "2026-11-11"
   },
+  "S 1353": {
+   "policyArea": "Public Lands and Natural Resources",
+   "title": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
+   "checked": "2026-12-18"
+  },
   "S 1383": {
    "policyArea": "Government Operations and Politics",
    "title": "Veterans Accessibility Advisory Committee Act of 2025",
@@ -2692,6 +2747,11 @@
    "policyArea": "Immigration",
    "title": "Laken Riley Act",
    "checked": "2026-11-11"
+  },
+  "S 6019": {
+   "policyArea": "",
+   "title": "James T. Woods Act",
+   "checked": "2026-12-18"
   },
   "S 629": {
    "policyArea": "Agriculture and Food",
