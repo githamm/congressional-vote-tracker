@@ -1,7 +1,7 @@
 {
  "_comment": "Cache for fetch_legislation.py, keyed by the Clerk's bill number. 'originals': Bioguide IDs of each bill's original cosponsors. 'stages': first date of each key action (reported by committee, passed House, passed Senate, presented to the President, vetoed, became law). 'sponsors': sponsor of each co-led bill.",
  "congress": 119,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "originals": {
   "H CON RES 114": {
    "originals": [
@@ -1971,7 +1971,7 @@
     "W000808"
    ],
    "total": 21,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H J RES 25": {
    "originals": [],
@@ -3165,7 +3165,7 @@
   "H R 10711": {
    "originals": [],
    "total": 2,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 10721": {
    "originals": [
@@ -3945,7 +3945,7 @@
     "W000788"
    ],
    "total": 141,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 1107": {
    "originals": [
@@ -4093,7 +4093,7 @@
     "N000191"
    ],
    "total": 1,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 1131": {
    "originals": [
@@ -4187,7 +4187,7 @@
     "B000825"
    ],
    "total": 3,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 11355": {
    "originals": [
@@ -4246,14 +4246,14 @@
     "H001068"
    ],
    "total": 57,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 11367": {
    "originals": [
     "H001100"
    ],
    "total": 4,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 11380": {
    "originals": [
@@ -4262,7 +4262,7 @@
     "Q000023"
    ],
    "total": 3,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 11408": {
    "originals": [
@@ -4282,7 +4282,7 @@
     "W000830"
    ],
    "total": 14,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 11444": {
    "originals": [
@@ -4299,7 +4299,7 @@
     "N000191"
    ],
    "total": 11,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 1145": {
    "originals": [
@@ -4319,7 +4319,7 @@
     "A000148"
    ],
    "total": 8,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 1151": {
    "originals": [
@@ -4362,7 +4362,7 @@
     "B001328"
    ],
    "total": 22,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 11542": {
    "originals": [
@@ -4371,7 +4371,7 @@
     "F000466"
    ],
    "total": 3,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 11546": {
    "originals": [
@@ -4400,7 +4400,7 @@
     "D000624"
    ],
    "total": 23,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 11547": {
    "originals": [
@@ -4435,7 +4435,7 @@
     "R000606"
    ],
    "total": 29,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 11578": {
    "originals": [
@@ -4443,7 +4443,7 @@
     "P000620"
    ],
    "total": 2,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 1159": {
    "originals": [
@@ -11805,7 +11805,7 @@
     "R000617"
    ],
    "total": 35,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 2353": {
    "originals": [
@@ -17815,7 +17815,7 @@
   "H R 3871": {
    "originals": [],
    "total": 3,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 3876": {
    "originals": [
@@ -21646,7 +21646,7 @@
   "H R 4863": {
    "originals": [],
    "total": 50,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 4872": {
    "originals": [],
@@ -22355,7 +22355,7 @@
     "B001324"
    ],
    "total": 13,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 4998": {
    "originals": [
@@ -33698,7 +33698,7 @@
     "M001196"
    ],
    "total": 126,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H R 929": {
    "originals": [
@@ -40151,7 +40151,7 @@
     "B001298"
    ],
    "total": 23,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   "H RES 533": {
    "originals": [
