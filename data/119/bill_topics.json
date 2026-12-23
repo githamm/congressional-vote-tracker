@@ -1,7 +1,7 @@
 {
  "_comment": "Congress.gov policy area (topic) for each bill voted on in this Congress, keyed by the Clerk's bill number as in all_votes.csv. Special rules (resolutions 'providing for consideration of' other bills) are all filed under 'Congress'; 'ruleFor' lists the bills they set up, so the page shows those bills' topics instead. Written by fetch_legislation.py.",
  "congress": 119,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "bills": {
   "H CON RES 108": {
    "policyArea": "International Affairs",
@@ -2149,17 +2149,17 @@
    "checked": "2026-12-22"
   },
   "H RES 1698": {
-   "policyArea": "",
+   "policyArea": "Congress",
    "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
-   "checked": "2026-12-16",
+   "checked": "2026-12-23",
    "ruleFor": [
     "S 4668"
    ]
   },
   "H RES 1699": {
-   "policyArea": "",
+   "policyArea": "Congress",
    "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
-   "checked": "2026-12-16",
+   "checked": "2026-12-23",
    "ruleFor": [
     "H R 11244",
     "H R 2306"
