@@ -1,7 +1,7 @@
 {
  "_comment": "Congress.gov policy area (topic) for each bill voted on in this Congress, keyed by the Clerk's bill number as in all_votes.csv. Special rules (resolutions 'providing for consideration of' other bills) are all filed under 'Congress'; 'ruleFor' lists the bills they set up, so the page shows those bills' topics instead. Written by fetch_legislation.py.",
  "congress": 119,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "bills": {
   "H CON RES 108": {
    "policyArea": "International Affairs",
@@ -2104,14 +2104,14 @@
    ]
   },
   "H RES 1689": {
-   "policyArea": "",
+   "policyArea": "Economics and Public Finance",
    "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 1520, with an amendment.",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   "H RES 1690": {
-   "policyArea": "",
+   "policyArea": "Government Operations and Politics",
    "title": "Impeaching Donald John Trump for high crimes and misdemeanors in the House of Representatives.",
-   "checked": "2026-12-17"
+   "checked": "2026-12-24"
   },
   "H RES 1691": {
    "policyArea": "Congress",
