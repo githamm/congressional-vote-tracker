@@ -1,7 +1,7 @@
 {
  "_comment": "Congress.gov policy area (topic) for each bill voted on in this Congress, keyed by the Clerk's bill number as in all_votes.csv. Special rules (resolutions 'providing for consideration of' other bills) are all filed under 'Congress'; 'ruleFor' lists the bills they set up, so the page shows those bills' topics instead. Written by fetch_legislation.py.",
  "congress": 119,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "bills": {
   "H CON RES 108": {
    "policyArea": "International Affairs",
@@ -319,9 +319,9 @@
    "checked": "2026-12-11"
   },
   "H R 11346": {
-   "policyArea": "",
-   "title": "To amend the definition of youth offender in the District of Columbia, and for other purposes.",
-   "checked": "2026-12-18"
+   "policyArea": "Crime and Law Enforcement",
+   "title": "D.C. Violent Crime Accountability Act",
+   "checked": "2026-12-25"
   },
   "H R 11373": {
    "policyArea": "Taxation",
@@ -2166,9 +2166,9 @@
    ]
   },
   "H RES 1704": {
-   "policyArea": "",
+   "policyArea": "Economics and Public Finance",
    "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments.",
-   "checked": "2026-12-18"
+   "checked": "2026-12-25"
   },
   "H RES 177": {
    "policyArea": "Congress",
@@ -2754,9 +2754,9 @@
    "checked": "2026-11-11"
   },
   "S 6019": {
-   "policyArea": "",
+   "policyArea": "Crime and Law Enforcement",
    "title": "James T. Woods Act",
-   "checked": "2026-12-18"
+   "checked": "2026-12-25"
   },
   "S 6088": {
    "policyArea": "Foreign Trade and International Finance",
