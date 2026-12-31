@@ -1,7 +1,7 @@
 {
  "_comment": "Cache for fetch_legislation.py, keyed by the Clerk's bill number. 'originals': Bioguide IDs of each bill's original cosponsors. 'stages': first date of each key action (reported by committee, passed House, passed Senate, presented to the President, vetoed, became law). 'sponsors': sponsor of each co-led bill.",
  "congress": 119,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "originals": {
   "H CON RES 114": {
    "originals": [
@@ -4481,7 +4481,7 @@
     "N000191"
    ],
    "total": 3,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "H R 1163": {
    "originals": [
@@ -12237,7 +12237,7 @@
     "D000617"
    ],
    "total": 113,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "H R 2411": {
    "originals": [
@@ -32084,7 +32084,7 @@
     "T000193"
    ],
    "total": 38,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "H R 8564": {
    "originals": [
@@ -34837,7 +34837,7 @@
     "F000476"
    ],
    "total": 17,
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "H R 9789": {
    "originals": [],
@@ -43103,11 +43103,12 @@
    "latestActionDate": "2025-02-27"
   },
   "H R 1681": {
+   "law": "2026-12-30",
    "president": "2026-12-18",
    "senate": "2026-12-14",
    "house": "2026-04-20",
    "reported": "2026-01-12",
-   "latestActionDate": "2026-12-18"
+   "latestActionDate": "2026-12-30"
   },
   "H R 1682": {
    "house": "2025-05-13",
@@ -43352,11 +43353,12 @@
    "latestActionDate": "2025-05-15"
   },
   "H R 3491": {
+   "law": "2026-12-30",
    "president": "2026-12-18",
    "senate": "2026-12-03",
    "house": "2026-07-20",
    "reported": "2026-07-02",
-   "latestActionDate": "2026-12-18"
+   "latestActionDate": "2026-12-30"
   },
   "H R 3554": {
    "latestActionDate": "2025-05-21"
@@ -43975,11 +43977,12 @@
    "latestActionDate": "2026-03-12"
   },
   "H R 7954": {
+   "law": "2026-12-30",
    "president": "2026-12-18",
    "senate": "2026-12-11",
    "house": "2026-11-17",
    "reported": "2026-10-29",
-   "latestActionDate": "2026-12-18"
+   "latestActionDate": "2026-12-30"
   },
   "H R 7978": {
    "latestActionDate": "2026-03-18"
